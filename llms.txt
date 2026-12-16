@@ -1,0 +1,11 @@
+# Analítica de datos para el negocio: de la pregunta a la decisión
+
+> Cómo analizar datos para decidir sin ser de tecnología: formular la pregunta, las hipótesis y el método (CRISP-DM y otros), los cuatro tipos de analítica, los datos (tablas, granularidad, uniones, limpieza y faltantes), lo mínimo de SQL y de tablas dinámicas, la estadística práctica (promedios, dispersión, correlación y causalidad, paradoja de Simpson, tamaño de la muestra), las técnicas del negocio (segmentación, cohortes, embudos, Pareto, canasta, RFM, precio-volumen-mezcla y varianza contra el presupuesto), pruebas A/B y diferencias en diferencias, predicción sencilla, contar una historia con datos, las herramientas (hoja de cálculo, BI, Python y SQL en el navegador, la IA como analista) y los errores y la ética del análisis.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/analitica-de-negocio/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/analitica-de-negocio/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/analitica-de-negocio/temario.md)

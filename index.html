@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Analítica de datos para el negocio: de la pregunta a la decisión</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Cómo analizar datos para decidir sin ser de tecnología: formular la pregunta, las hipótesis y el método (CRISP-DM y otros), los cuatro tipos de analítica, los datos (tablas, granularidad, uniones, limpieza y faltantes), lo mínimo de SQL y de tablas dinámicas, la estadística práctica (promedios, dispersión, correlación y causalidad, paradoja de Simpson, tamaño de la muestra), las técnicas del negocio (segmentación, cohortes, embudos, Pareto, canasta, RFM, precio-volumen-mezcla y varianza contra el presupuesto), pruebas A/B y diferencias en diferencias, predicción sencilla, contar una historia con datos, las herramientas (hoja de cálculo, BI, Python y SQL en el navegador, la IA como analista) y los errores y la ética del análisis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="index">
+<header class="topbar"><a class="brand" href="index.html">Analítica de <b>datos</b> para el negocio</a><span class="eyebrow">Curso visual e interactivo · Datos e inteligencia artificial</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+
+<header class="hero">
+  <span class="eyebrow">Curso visual e interactivo · Datos e inteligencia artificial</span>
+  <h1>Un dato no decide nada: la decisión empieza en una buena pregunta y termina en una acción</h1>
+  <p class="lede">Las empresas acumulan datos, pero pocas decisiones cambian por culpa de un análisis. Muchas veces el problema no es el cálculo: es que nadie formuló bien la pregunta, que los datos no se podían unir, que el promedio escondía dos grupos o que la conclusión no llegó a quien decide. Este curso recorre el camino completo, de la pregunta de negocio a la recomendación, con las técnicas que usan a diario los analistas (segmentar, cohortes, embudos, Pareto, RFM, precio-volumen-mezcla, pruebas A/B), la estadística que hace falta para no engañarse y las herramientas con que se hace, incluida la IA como analista a la que hay que saber hacerle preguntas y a la que hay que verificarle las respuestas.</p>
+</header>
+
+<section>
+  <h2>Cómo usar este curso</h2>
+  <div class="prose">
+    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 16 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Para quién es.</b> Personas de cualquier área (ventas, finanzas, atención, operaciones, recursos humanos, mercadeo) que no son de tecnología y quieren analizar datos para decidir mejor. No hace falta saber estadística ni programar: cada idea se explica primero con una analogía y después con su nombre técnico. Para el fondo técnico están «Ciencia de datos» (modelos y aprendizaje automático), «Series de tiempo» (pronósticos a fondo), «Muestreo y control de calidad» (cómo se elige y se dimensiona una muestra) y «Diseño de experimentos» (experimentos bien planeados). Este curso va antes de «Tableros de indicadores»: aquí se aprende a analizar y a contar el hallazgo; allá, a mantenerlo vivo en un tablero.</p>
+    <p><b>Cómo está hecho.</b> Alimentos Ejemplo, un fabricante ficticio de alimentos envasados que vende 100 millones de dólares al año a tiendas y cadenas, pone los casos. Tomás Quintero, analista de inteligencia de negocios (BI), recibe las preguntas, arma los datos y construye los análisis; Camila Rojas, gerente de control de gestión, es quien necesita la respuesta para decidir y quien lo obliga a explicarla sin jerga. Los laboratorios corren en la página: mueves un filtro, un umbral, un deslizador o una muestra y ves cambiar el resultado, desde un promedio engañoso hasta el tamaño de una prueba A/B. Las prácticas usan herramientas públicas, gratuitas y sin registro: SQL y Python en el navegador y archivos de datos de ejemplo que se descargan del curso. Power BI, Looker Studio, Metabase, Excel y las demás marcas aparecen solo como ejemplos públicos del mercado.</p>
+  </div>
+</section>
+<p class="descargas para-ia">Para leerlo con un asistente de IA: <a href="curso-completo.md" download>el curso completo en Markdown (.md)</a><a href="llms.txt">llms.txt</a></p>
+
+<details class="stage" id="temario" open><summary><h2><span class="pn">Empieza aquí</span> Tabla de contenido</h2></summary>
+  <div class="mods">
+    <a class="mod" href="temario.html"><span class="n">≡</span><b>Tabla de contenido</b><p>Cada capítulo con sus secciones y sus laboratorios.</p></a>
+  </div>
+</details>
+
+<details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> De la pregunta a la decisión</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="de-la-pregunta-a-la-decision"><span class="n">01</span><b>De la pregunta de negocio a la decisión: hipótesis y método</b><p>Cómo se convierte «las ventas están flojas» en una pregunta que los datos pueden contestar, con una hipótesis, una decisión asociada y un método de trabajo.</p></div>
+    <div class="mod soon" data-id="cuatro-tipos-de-analitica"><span class="n">02</span><b>Descriptiva, diagnóstica, predictiva y prescriptiva: qué pregunta responde cada una</b><p>Qué pasó, por qué pasó, qué pasará y qué hacer: los cuatro tipos de analítica con ejemplos de ventas, cobranza y compras, y por qué casi nunca hay que saltarse el primero.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> Los datos con que se analiza</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="de-donde-salen-los-datos"><span class="n">03</span><b>De dónde salen los datos: tablas, filas, columnas y granularidad</b><p>Los sistemas que producen los datos, cómo se ve una tabla bien armada y por qué la granularidad (qué representa cada fila) decide qué se puede analizar.</p></div>
+    <div class="mod soon" data-id="unir-limpiar-faltantes"><span class="n">04</span><b>Unir tablas, limpiar datos y tratar los datos faltantes</b><p>Cómo se juntan las tablas de distintos sistemas sin perder ni duplicar filas, qué suciedad es normal en los datos y qué hacer cuando falta un valor.</p></div>
+    <div class="mod soon" data-id="sql-y-tablas-dinamicas"><span class="n">05</span><b>Lo mínimo de SQL y de tablas dinámicas para preguntarle a los datos</b><p>Las cinco o seis instrucciones de SQL que resuelven la mayoría de las preguntas, y la tabla dinámica de la hoja de cálculo como la misma idea con el ratón.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Estadística práctica para no engañarse</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="promedios-y-distribuciones"><span class="n">06</span><b>Promedios, medianas, dispersión y distribuciones: resumir sin esconder</b><p>Cuándo el promedio engaña, por qué la mediana y la dispersión cuentan más de lo que parece y cómo se ve la forma de los datos con un histograma.</p></div>
+    <div class="mod soon" data-id="correlacion-causalidad-simpson"><span class="n">07</span><b>Correlación no es causalidad, confusores y la paradoja de Simpson</b><p>Por qué dos cosas que se mueven juntas no tienen por qué causarse, cómo un tercer factor engaña y cómo un resultado total puede decir lo contrario de cada grupo.</p></div>
+    <div class="mod soon" data-id="tamano-de-la-muestra"><span class="n">08</span><b>Cuántos datos bastan: muestras, incertidumbre y significancia sin fórmulas</b><p>Por qué una diferencia pequeña con pocos datos no se puede creer, qué significan el margen de error, el intervalo y el valor p, y cuánta muestra pide una decisión.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Las técnicas del análisis de negocio</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="segmentar-pareto-rfm"><span class="n">09</span><b>Segmentación, Pareto y RFM: no todos los clientes valen lo mismo</b><p>Cómo se divide una cartera en grupos que se tratan distinto, la regla del 80/20 para encontrar lo que más pesa y la clasificación RFM por recencia, frecuencia y monto.</p></div>
+    <div class="mod soon" data-id="cohortes-embudos-canasta"><span class="n">10</span><b>Cohortes, embudos y análisis de canasta: seguir el comportamiento en el tiempo</b><p>Cómo se compara a los clientes que empezaron juntos, dónde se pierde la gente en un proceso de varios pasos y qué se compra a la vez.</p></div>
+    <div class="mod soon" data-id="precio-volumen-mezcla-y-varianza"><span class="n">11</span><b>Precio, volumen y mezcla, y la varianza contra el presupuesto</b><p>Cómo se explica en pasos por qué el ingreso o el margen cambiaron frente al año pasado o al presupuesto, y cómo se separa lo que pasó por precio, por volumen y por mezcla de productos.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-5" open><summary><h2><span class="pn">Parte 5</span> Experimentar, predecir y contar</h2><span class="cuenta" data-etapa-cuenta="5"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="experimentos-ab"><span class="n">12</span><b>Experimentos: pruebas A/B y diferencias en diferencias</b><p>Cómo se sabe si un cambio funcionó, con dos grupos al azar y, cuando no se puede, comparando antes y después contra un grupo de referencia.</p></div>
+    <div class="mod soon" data-id="prediccion-sencilla"><span class="n">13</span><b>Predicción sencilla: regresión, pronóstico y árboles, y cómo leer un modelo sin construirlo</b><p>Qué hacen una línea de tendencia, un pronóstico simple y un árbol de decisión, y cómo evaluar un modelo que construyó otra persona, otra herramienta o una IA.</p></div>
+    <div class="mod soon" data-id="contar-una-historia-con-datos"><span class="n">14</span><b>Contar una historia con datos: el mensaje, el gráfico y la recomendación</b><p>Cómo se ordena un hallazgo para que quien decide lo entienda y actúe: la estructura del mensaje, el gráfico que corresponde a cada pregunta y la recomendación.</p></div>
+    <div class="mod soon" data-id="herramientas-e-ia-como-analista"><span class="n">15</span><b>Herramientas del análisis y la IA como analista</b><p>Qué herramienta conviene para cada trabajo (hoja de cálculo, BI, SQL, Python) y cómo se usa un asistente de IA para preguntarle a los datos sin creerle todo.</p></div>
+    <div class="mod soon" data-id="errores-sesgos-y-etica"><span class="n">16</span><b>Errores, sesgos y ética del análisis: no engañarse y no engañar</b><p>Los sesgos que llevan a conclusiones falsas, el cherry picking y otras malas prácticas, y las reglas de privacidad y de responsabilidad al analizar datos de personas.</p></div>
+  </div>
+</details>
+
+
+
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+</body>
+</html>
