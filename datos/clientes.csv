@@ -1,0 +1,996 @@
+cliente_id,nombre,region,canal,fecha_alta
+C0001,Hipermercado Don Pedro 0001,Norte,cadenas,2023-02-02
+C0002,Mercados Doña Inés 0002,Norte,cadenas,2023-02-27
+C0003,Autoservicio El Roble 0003,Centro,cadenas,2023-01-17
+C0004,Supermercados La Plaza 0004,Norte,cadenas,2022-08-10
+C0005,Hipermercado La Esquina 0005,Sur,cadenas,2021-03-21
+C0006,Mercados Santa Rosa 0006,Sur,cadenas,2024-01-20
+C0007,Autoservicio del Centro 0007,Norte,cadenas,2022-11-08
+C0008,Supermercados La Económica 0008,Sur,cadenas,2022-07-24
+C0009,Hipermercado La Paz 0009,Centro,cadenas,2021-11-09
+C0010,Mercados Las Flores 0010,Sur,cadenas,2022-09-22
+C0011,Autoservicio El Trébol 0011,Centro,cadenas,2024-10-27
+C0012,Supermercados San José 0012,Norte,cadenas,2023-08-22
+C0013,Hipermercado Los Pinos 0013,Centro,cadenas,2024-07-17
+C0014,Mercados del Sur 0014,Norte,cadenas,2023-11-09
+C0015,Autoservicio El Sol 0015,Centro,cadenas,2022-10-24
+C0016,Supermercados del Norte 0016,Norte,cadenas,2022-12-27
+C0017,Hipermercado Don Pedro 0017,Centro,cadenas,2024-04-03
+C0018,Mercados Doña Inés 0018,Centro,cadenas,2022-02-04
+C0019,Autoservicio El Roble 0019,Centro,cadenas,2024-09-15
+C0020,Supermercados La Plaza 0020,Centro,cadenas,2023-06-11
+C0021,Hipermercado La Esquina 0021,Centro,cadenas,2021-08-17
+C0022,Mercados Santa Rosa 0022,Centro,cadenas,2023-01-28
+C0023,Autoservicio del Centro 0023,Norte,cadenas,2021-04-27
+C0024,Supermercados La Económica 0024,Sur,cadenas,2023-04-11
+C0025,Hipermercado La Paz 0025,Norte,cadenas,2021-07-24
+C0026,Mercados Las Flores 0026,Centro,cadenas,2022-11-21
+C0027,Autoservicio El Trébol 0027,Sur,cadenas,2023-09-13
+C0028,Supermercados San José 0028,Sur,cadenas,2024-06-26
+C0029,Hipermercado Los Pinos 0029,Norte,cadenas,2023-07-07
+C0030,Mercados del Sur 0030,Centro,cadenas,2024-08-13
+C0031,Autoservicio El Sol 0031,Centro,cadenas,2022-01-27
+C0032,Supermercados del Norte 0032,Centro,cadenas,2023-08-29
+C0033,Hipermercado Don Pedro 0033,Sur,cadenas,2024-02-15
+C0034,Mercados Doña Inés 0034,Sur,cadenas,2021-12-07
+C0035,Autoservicio El Roble 0035,Norte,cadenas,2021-03-26
+C0036,Supermercados La Plaza 0036,Sur,cadenas,2022-07-05
+C0037,Hipermercado La Esquina 0037,Norte,cadenas,2023-10-28
+C0038,Mercados Santa Rosa 0038,Norte,cadenas,2024-09-30
+C0039,Autoservicio del Centro 0039,Centro,cadenas,2024-06-15
+C0040,Supermercados La Económica 0040,Norte,cadenas,2022-04-26
+C0041,Hipermercado La Paz 0041,Centro,cadenas,2023-06-27
+C0042,Mercados Las Flores 0042,Centro,cadenas,2024-10-15
+C0043,Autoservicio El Trébol 0043,Centro,cadenas,2022-10-02
+C0044,Supermercados San José 0044,Sur,cadenas,2022-08-01
+C0045,Hipermercado Los Pinos 0045,Norte,cadenas,2023-09-13
+C0046,Mercados del Sur 0046,Sur,cadenas,2021-05-23
+C0047,Autoservicio El Sol 0047,Centro,cadenas,2023-12-02
+C0048,Supermercados del Norte 0048,Centro,cadenas,2021-11-18
+C0049,Hipermercado Don Pedro 0049,Sur,cadenas,2024-07-29
+C0050,Mercados Doña Inés 0050,Norte,cadenas,2022-10-15
+C0051,Autoservicio El Roble 0051,Sur,cadenas,2021-12-16
+C0052,Supermercados La Plaza 0052,Norte,cadenas,2022-08-03
+C0053,Hipermercado La Esquina 0053,Centro,cadenas,2021-11-17
+C0054,Mercados Santa Rosa 0054,Sur,cadenas,2022-07-12
+C0055,Autoservicio del Centro 0055,Centro,cadenas,2023-08-01
+C0056,Supermercados La Económica 0056,Sur,cadenas,2024-08-01
+C0057,Hipermercado La Paz 0057,Norte,cadenas,2023-06-26
+C0058,Mercados Las Flores 0058,Centro,cadenas,2022-06-25
+C0059,Autoservicio El Trébol 0059,Centro,cadenas,2022-08-02
+C0060,Supermercados San José 0060,Norte,cadenas,2023-07-27
+C0061,Hipermercado Los Pinos 0061,Norte,cadenas,2023-01-26
+C0062,Mercados del Sur 0062,Norte,cadenas,2023-10-15
+C0063,Autoservicio El Sol 0063,Norte,cadenas,2021-05-13
+C0064,Supermercados del Norte 0064,Centro,cadenas,2022-10-03
+C0065,Hipermercado Don Pedro 0065,Sur,cadenas,2021-02-20
+C0066,Mercados Doña Inés 0066,Norte,cadenas,2022-05-13
+C0067,Autoservicio El Roble 0067,Norte,cadenas,2021-12-02
+C0068,Supermercados La Plaza 0068,Norte,cadenas,2023-08-23
+C0069,Hipermercado La Esquina 0069,Sur,cadenas,2023-02-18
+C0070,Mercados Santa Rosa 0070,Centro,cadenas,2022-05-08
+C0071,Autoservicio del Centro 0071,Sur,cadenas,2023-07-30
+C0072,Supermercados La Económica 0072,Centro,cadenas,2022-09-29
+C0073,Hipermercado La Paz 0073,Sur,cadenas,2022-11-05
+C0074,Mercados Las Flores 0074,Norte,cadenas,2022-01-16
+C0075,Autoservicio El Trébol 0075,Centro,cadenas,2023-02-15
+C0076,Supermercados San José 0076,Sur,cadenas,2022-05-26
+C0077,Hipermercado Los Pinos 0077,Centro,cadenas,2021-05-27
+C0078,Mercados del Sur 0078,Centro,cadenas,2023-07-20
+C0079,Autoservicio El Sol 0079,Norte,cadenas,2022-11-13
+C0080,Supermercados del Norte 0080,Norte,cadenas,2023-04-21
+C0081,Distribuidora Don Pedro 0081,Norte,distribuidores,2023-06-11
+C0082,Comercial Doña Inés 0082,Norte,distribuidores,2021-03-23
+C0083,Abastos El Roble 0083,Norte,distribuidores,2022-05-16
+C0084,Distribuidora La Plaza 0084,Norte,distribuidores,2023-06-17
+C0085,Comercial La Esquina 0085,Norte,distribuidores,2024-08-13
+C0086,Abastos Santa Rosa 0086,Centro,distribuidores,2021-05-29
+C0087,Distribuidora del Centro 0087,Centro,distribuidores,2023-10-16
+C0088,Comercial La Económica 0088,Norte,distribuidores,2023-12-10
+C0089,Abastos La Paz 0089,Centro,distribuidores,2023-12-06
+C0090,Distribuidora Las Flores 0090,Norte,distribuidores,2021-11-15
+C0091,Comercial El Trébol 0091,Centro,distribuidores,2022-05-03
+C0092,Abastos San José 0092,Centro,distribuidores,2021-12-29
+C0093,Distribuidora Los Pinos 0093,Sur,distribuidores,2024-04-02
+C0094,Comercial del Sur 0094,Norte,distribuidores,2023-12-08
+C0095,Abastos El Sol 0095,Sur,distribuidores,2024-09-11
+C0096,Distribuidora del Norte 0096,Norte,distribuidores,2024-09-03
+C0097,Comercial Don Pedro 0097,Centro,distribuidores,2022-09-07
+C0098,Abastos Doña Inés 0098,Norte,distribuidores,2024-05-20
+C0099,Distribuidora El Roble 0099,Centro,distribuidores,2024-03-05
+C0100,Comercial La Plaza 0100,Sur,distribuidores,2023-07-31
+C0101,Abastos La Esquina 0101,Norte,distribuidores,2024-09-18
+C0102,Distribuidora Santa Rosa 0102,Sur,distribuidores,2021-04-29
+C0103,Comercial del Centro 0103,Sur,distribuidores,2023-10-04
+C0104,Abastos La Económica 0104,Norte,distribuidores,2024-03-17
+C0105,Distribuidora La Paz 0105,Centro,distribuidores,2023-01-20
+C0106,Comercial Las Flores 0106,Sur,distribuidores,2022-02-22
+C0107,Abastos El Trébol 0107,Norte,distribuidores,2024-05-03
+C0108,Distribuidora San José 0108,Centro,distribuidores,2021-02-28
+C0109,Comercial Los Pinos 0109,Norte,distribuidores,2023-01-19
+C0110,Abastos del Sur 0110,Centro,distribuidores,2022-01-24
+C0111,Distribuidora El Sol 0111,Norte,distribuidores,2023-04-26
+C0112,Comercial del Norte 0112,Centro,distribuidores,2023-08-19
+C0113,Abastos Don Pedro 0113,Centro,distribuidores,2024-10-23
+C0114,Distribuidora Doña Inés 0114,Centro,distribuidores,2023-02-08
+C0115,Comercial El Roble 0115,Sur,distribuidores,2024-09-28
+C0116,Abastos La Plaza 0116,Norte,distribuidores,2022-12-19
+C0117,Distribuidora La Esquina 0117,Norte,distribuidores,2021-08-20
+C0118,Comercial Santa Rosa 0118,Sur,distribuidores,2023-10-03
+C0119,Abastos del Centro 0119,Norte,distribuidores,2022-02-16
+C0120,Distribuidora La Económica 0120,Centro,distribuidores,2022-05-23
+C0121,Comercial La Paz 0121,Sur,distribuidores,2023-02-07
+C0122,Abastos Las Flores 0122,Norte,distribuidores,2021-12-10
+C0123,Distribuidora El Trébol 0123,Sur,distribuidores,2023-04-23
+C0124,Comercial San José 0124,Sur,distribuidores,2024-01-16
+C0125,Abastos Los Pinos 0125,Centro,distribuidores,2023-08-08
+C0126,Distribuidora del Sur 0126,Norte,distribuidores,2024-01-25
+C0127,Comercial El Sol 0127,Norte,distribuidores,2022-03-19
+C0128,Abastos del Norte 0128,Norte,distribuidores,2023-04-11
+C0129,Distribuidora Don Pedro 0129,Sur,distribuidores,2023-06-25
+C0130,Comercial Doña Inés 0130,Centro,distribuidores,2023-10-28
+C0131,Bodega El Roble 0131,Centro,tiendas,2021-11-16
+C0132,Tienda La Plaza 0132,Centro,tiendas,2024-03-03
+C0133,Abarrotes La Esquina 0133,Centro,tiendas,2024-05-22
+C0134,Minimercado Santa Rosa 0134,Centro,tiendas,2022-06-12
+C0135,Bodega del Centro 0135,Centro,tiendas,2023-05-03
+C0136,Tienda La Económica 0136,Sur,tiendas,2023-09-03
+C0137,Abarrotes La Paz 0137,Sur,tiendas,2024-04-06
+C0138,Minimercado Las Flores 0138,Norte,tiendas,2022-10-06
+C0139,Bodega El Trébol 0139,Sur,tiendas,2024-09-25
+C0140,Tienda San José 0140,Centro,tiendas,2024-01-28
+C0141,Abarrotes Los Pinos 0141,Norte,tiendas,2022-05-31
+C0142,Minimercado del Sur 0142,Norte,tiendas,2023-01-04
+C0143,Bodega El Sol 0143,Norte,tiendas,2022-01-12
+C0144,Tienda del Norte 0144,Centro,tiendas,2022-04-17
+C0145,Abarrotes Don Pedro 0145,Sur,tiendas,2022-07-30
+C0146,Minimercado Doña Inés 0146,Sur,tiendas,2021-12-03
+C0147,Bodega El Roble 0147,Norte,tiendas,2023-10-18
+C0148,Tienda La Plaza 0148,Norte,tiendas,2023-01-07
+C0149,Abarrotes La Esquina 0149,Norte,tiendas,2024-05-22
+C0150,Minimercado Santa Rosa 0150,Norte,tiendas,2022-12-25
+C0151,Bodega del Centro 0151,Sur,tiendas,2023-12-20
+C0152,Tienda La Económica 0152,Norte,tiendas,2023-12-16
+C0153,Abarrotes La Paz 0153,Sur,tiendas,2023-08-03
+C0154,Minimercado Las Flores 0154,Centro,tiendas,2024-06-04
+C0155,Bodega El Trébol 0155,Norte,tiendas,2021-07-09
+C0156,Tienda San José 0156,Sur,tiendas,2022-01-23
+C0157,Abarrotes Los Pinos 0157,Centro,tiendas,2023-02-06
+C0158,Minimercado del Sur 0158,Sur,tiendas,2021-03-05
+C0159,Bodega El Sol 0159,Centro,tiendas,2021-08-14
+C0160,Tienda del Norte 0160,Sur,tiendas,2022-12-10
+C0161,Abarrotes Don Pedro 0161,Norte,tiendas,2023-09-20
+C0162,Minimercado Doña Inés 0162,Centro,tiendas,2022-06-03
+C0163,Bodega El Roble 0163,Sur,tiendas,2024-01-27
+C0164,Tienda La Plaza 0164,Centro,tiendas,2024-10-10
+C0165,Abarrotes La Esquina 0165,Sur,tiendas,2024-06-26
+C0166,Minimercado Santa Rosa 0166,Sur,tiendas,2024-08-30
+C0167,Bodega del Centro 0167,Centro,tiendas,2021-12-10
+C0168,Tienda La Económica 0168,Centro,tiendas,2022-01-26
+C0169,Abarrotes La Paz 0169,Norte,tiendas,2024-04-25
+C0170,Minimercado Las Flores 0170,Norte,tiendas,2024-10-18
+C0171,Bodega El Trébol 0171,Sur,tiendas,2021-05-11
+C0172,Tienda San José 0172,Norte,tiendas,2023-04-18
+C0173,Abarrotes Los Pinos 0173,Centro,tiendas,2023-03-06
+C0174,Minimercado del Sur 0174,Sur,tiendas,2024-05-26
+C0175,Bodega El Sol 0175,Centro,tiendas,2021-02-28
+C0176,Tienda del Norte 0176,Sur,tiendas,2021-07-15
+C0177,Abarrotes Don Pedro 0177,Sur,tiendas,2023-09-08
+C0178,Minimercado Doña Inés 0178,Centro,tiendas,2022-11-17
+C0179,Bodega El Roble 0179,Sur,tiendas,2023-01-21
+C0180,Tienda La Plaza 0180,Centro,tiendas,2023-07-07
+C0181,Abarrotes La Esquina 0181,Centro,tiendas,2024-04-11
+C0182,Minimercado Santa Rosa 0182,Norte,tiendas,2022-01-14
+C0183,Bodega del Centro 0183,Centro,tiendas,2023-11-20
+C0184,Tienda La Económica 0184,Centro,tiendas,2024-05-12
+C0185,Abarrotes La Paz 0185,Norte,tiendas,2021-05-03
+C0186,Minimercado Las Flores 0186,Norte,tiendas,2022-01-19
+C0187,Bodega El Trébol 0187,Norte,tiendas,2022-02-04
+C0188,Tienda San José 0188,Norte,tiendas,2022-11-02
+C0189,Abarrotes Los Pinos 0189,Norte,tiendas,2024-09-06
+C0190,Minimercado del Sur 0190,Centro,tiendas,2022-09-17
+C0191,Bodega El Sol 0191,Norte,tiendas,2024-07-25
+C0192,Tienda del Norte 0192,Sur,tiendas,2024-08-24
+C0193,Abarrotes Don Pedro 0193,Sur,tiendas,2021-03-22
+C0194,Minimercado Doña Inés 0194,Sur,tiendas,2022-12-01
+C0195,Bodega El Roble 0195,Norte,tiendas,2024-02-09
+C0196,Tienda La Plaza 0196,Centro,tiendas,2024-02-11
+C0197,Abarrotes La Esquina 0197,Norte,tiendas,2022-10-12
+C0198,Minimercado Santa Rosa 0198,Sur,tiendas,2024-06-21
+C0199,Bodega del Centro 0199,Norte,tiendas,2022-01-23
+C0200,Tienda La Económica 0200,Centro,tiendas,2021-09-26
+C0201,Abarrotes La Paz 0201,Centro,tiendas,2022-04-02
+C0202,Minimercado Las Flores 0202,Norte,tiendas,2022-11-23
+C0203,Bodega El Trébol 0203,Sur,tiendas,2022-02-14
+C0204,Tienda San José 0204,Sur,tiendas,2023-01-22
+C0205,Abarrotes Los Pinos 0205,Sur,tiendas,2023-04-26
+C0206,Minimercado del Sur 0206,Norte,tiendas,2023-09-04
+C0207,Bodega El Sol 0207,Centro,tiendas,2022-10-06
+C0208,Tienda del Norte 0208,Centro,tiendas,2022-04-12
+C0209,Abarrotes Don Pedro 0209,Centro,tiendas,2021-08-30
+C0210,Minimercado Doña Inés 0210,Sur,tiendas,2021-09-25
+C0211,Bodega El Roble 0211,Sur,tiendas,2021-04-23
+C0212,Tienda La Plaza 0212,Sur,tiendas,2021-04-28
+C0213,Abarrotes La Esquina 0213,Centro,tiendas,2021-10-19
+C0214,Minimercado Santa Rosa 0214,Centro,tiendas,2024-04-14
+C0215,Bodega del Centro 0215,Centro,tiendas,2021-11-28
+C0216,Tienda La Económica 0216,Norte,tiendas,2022-11-08
+C0217,Abarrotes La Paz 0217,Sur,tiendas,2022-08-21
+C0218,Minimercado Las Flores 0218,Norte,tiendas,2024-03-26
+C0219,Bodega El Trébol 0219,Norte,tiendas,2021-11-16
+C0220,Tienda San José 0220,Centro,tiendas,2022-02-08
+C0221,Abarrotes Los Pinos 0221,Centro,tiendas,2022-12-20
+C0222,Minimercado del Sur 0222,Norte,tiendas,2024-09-30
+C0223,Bodega El Sol 0223,Norte,tiendas,2023-07-22
+C0224,Tienda del Norte 0224,Centro,tiendas,2023-01-31
+C0225,Abarrotes Don Pedro 0225,Norte,tiendas,2022-10-04
+C0226,Minimercado Doña Inés 0226,Sur,tiendas,2022-05-16
+C0227,Bodega El Roble 0227,Sur,tiendas,2021-09-13
+C0228,Tienda La Plaza 0228,Norte,tiendas,2021-11-25
+C0229,Abarrotes La Esquina 0229,Norte,tiendas,2022-08-25
+C0230,Minimercado Santa Rosa 0230,Sur,tiendas,2021-07-24
+C0231,Bodega del Centro 0231,Norte,tiendas,2023-02-04
+C0232,Tienda La Económica 0232,Norte,tiendas,2024-01-16
+C0233,Abarrotes La Paz 0233,Centro,tiendas,2021-04-15
+C0234,Minimercado Las Flores 0234,Sur,tiendas,2021-09-14
+C0235,Bodega El Trébol 0235,Sur,tiendas,2021-05-22
+C0236,Tienda San José 0236,Norte,tiendas,2024-04-17
+C0237,Abarrotes Los Pinos 0237,Centro,tiendas,2021-10-21
+C0238,Minimercado del Sur 0238,Norte,tiendas,2023-12-14
+C0239,Bodega El Sol 0239,Centro,tiendas,2024-03-11
+C0240,Tienda del Norte 0240,Norte,tiendas,2022-11-13
+C0241,Abarrotes Don Pedro 0241,Norte,tiendas,2024-02-19
+C0242,Minimercado Doña Inés 0242,Norte,tiendas,2023-03-18
+C0243,Bodega El Roble 0243,Centro,tiendas,2023-11-18
+C0244,Tienda La Plaza 0244,Norte,tiendas,2021-05-07
+C0245,Abarrotes La Esquina 0245,Norte,tiendas,2022-08-27
+C0246,Minimercado Santa Rosa 0246,Centro,tiendas,2021-12-30
+C0247,Bodega del Centro 0247,Centro,tiendas,2021-06-09
+C0248,Tienda La Económica 0248,Centro,tiendas,2023-05-31
+C0249,Abarrotes La Paz 0249,Sur,tiendas,2024-04-23
+C0250,Minimercado Las Flores 0250,Centro,tiendas,2023-10-10
+C0251,Bodega El Trébol 0251,Norte,tiendas,2022-03-11
+C0252,Tienda San José 0252,Norte,tiendas,2022-07-26
+C0253,Abarrotes Los Pinos 0253,Norte,tiendas,2022-09-30
+C0254,Minimercado del Sur 0254,Norte,tiendas,2023-05-10
+C0255,Bodega El Sol 0255,Norte,tiendas,2023-06-21
+C0256,Tienda del Norte 0256,Centro,tiendas,2022-05-09
+C0257,Abarrotes Don Pedro 0257,Centro,tiendas,2022-05-31
+C0258,Minimercado Doña Inés 0258,Norte,tiendas,2024-07-22
+C0259,Bodega El Roble 0259,Sur,tiendas,2023-05-10
+C0260,Tienda La Plaza 0260,Centro,tiendas,2021-07-29
+C0261,Abarrotes La Esquina 0261,Norte,tiendas,2023-03-10
+C0262,Minimercado Santa Rosa 0262,Sur,tiendas,2023-05-11
+C0263,Bodega del Centro 0263,Norte,tiendas,2021-05-17
+C0264,Tienda La Económica 0264,Centro,tiendas,2022-09-22
+C0265,Abarrotes La Paz 0265,Centro,tiendas,2023-01-14
+C0266,Minimercado Las Flores 0266,Centro,tiendas,2024-10-24
+C0267,Bodega El Trébol 0267,Norte,tiendas,2023-10-06
+C0268,Tienda San José 0268,Norte,tiendas,2021-10-29
+C0269,Abarrotes Los Pinos 0269,Norte,tiendas,2022-09-04
+C0270,Minimercado del Sur 0270,Sur,tiendas,2023-08-06
+C0271,Bodega El Sol 0271,Centro,tiendas,2024-03-04
+C0272,Tienda del Norte 0272,Norte,tiendas,2021-07-14
+C0273,Abarrotes Don Pedro 0273,Sur,tiendas,2024-08-24
+C0274,Minimercado Doña Inés 0274,Norte,tiendas,2024-07-10
+C0275,Bodega El Roble 0275,Sur,tiendas,2023-08-27
+C0276,Tienda La Plaza 0276,Norte,tiendas,2024-04-16
+C0277,Abarrotes La Esquina 0277,Centro,tiendas,2022-05-17
+C0278,Minimercado Santa Rosa 0278,Centro,tiendas,2023-04-18
+C0279,Bodega del Centro 0279,Sur,tiendas,2022-10-04
+C0280,Tienda La Económica 0280,Centro,tiendas,2023-01-24
+C0281,Abarrotes La Paz 0281,Norte,tiendas,2021-12-31
+C0282,Minimercado Las Flores 0282,Sur,tiendas,2023-10-01
+C0283,Bodega El Trébol 0283,Centro,tiendas,2021-12-21
+C0284,Tienda San José 0284,Centro,tiendas,2024-01-06
+C0285,Abarrotes Los Pinos 0285,Norte,tiendas,2023-07-12
+C0286,Minimercado del Sur 0286,Norte,tiendas,2021-03-23
+C0287,Bodega El Sol 0287,Norte,tiendas,2023-08-10
+C0288,Tienda del Norte 0288,Norte,tiendas,2022-05-10
+C0289,Abarrotes Don Pedro 0289,Centro,tiendas,2022-10-21
+C0290,Minimercado Doña Inés 0290,Norte,tiendas,2021-06-24
+C0291,Bodega El Roble 0291,Sur,tiendas,2021-07-25
+C0292,Tienda La Plaza 0292,Centro,tiendas,2024-06-24
+C0293,Abarrotes La Esquina 0293,Centro,tiendas,2021-10-17
+C0294,Minimercado Santa Rosa 0294,Norte,tiendas,2021-05-08
+C0295,Bodega del Centro 0295,Centro,tiendas,2021-08-05
+C0296,Tienda La Económica 0296,Centro,tiendas,2024-05-03
+C0297,Abarrotes La Paz 0297,Norte,tiendas,2022-06-09
+C0298,Minimercado Las Flores 0298,Centro,tiendas,2024-10-27
+C0299,Bodega El Trébol 0299,Norte,tiendas,2023-03-30
+C0300,Tienda San José 0300,Sur,tiendas,2022-04-27
+C0301,Abarrotes Los Pinos 0301,Sur,tiendas,2021-07-02
+C0302,Minimercado del Sur 0302,Sur,tiendas,2023-08-14
+C0303,Bodega El Sol 0303,Norte,tiendas,2021-05-12
+C0304,Tienda del Norte 0304,Sur,tiendas,2021-07-08
+C0305,Abarrotes Don Pedro 0305,Norte,tiendas,2024-07-03
+C0306,Minimercado Doña Inés 0306,Norte,tiendas,2023-12-22
+C0307,Bodega El Roble 0307,Norte,tiendas,2021-02-20
+C0308,Tienda La Plaza 0308,Sur,tiendas,2023-01-08
+C0309,Abarrotes La Esquina 0309,Centro,tiendas,2021-03-25
+C0310,Minimercado Santa Rosa 0310,Sur,tiendas,2024-10-15
+C0311,Bodega del Centro 0311,Centro,tiendas,2024-10-19
+C0312,Tienda La Económica 0312,Centro,tiendas,2024-05-04
+C0313,Abarrotes La Paz 0313,Centro,tiendas,2024-01-31
+C0314,Minimercado Las Flores 0314,Sur,tiendas,2021-12-30
+C0315,Bodega El Trébol 0315,Centro,tiendas,2024-07-09
+C0316,Tienda San José 0316,Norte,tiendas,2021-11-11
+C0317,Abarrotes Los Pinos 0317,Norte,tiendas,2023-07-02
+C0318,Minimercado del Sur 0318,Sur,tiendas,2024-06-07
+C0319,Bodega El Sol 0319,Sur,tiendas,2022-01-18
+C0320,Tienda del Norte 0320,Norte,tiendas,2023-11-02
+C0321,Abarrotes Don Pedro 0321,Norte,tiendas,2023-09-07
+C0322,Minimercado Doña Inés 0322,Norte,tiendas,2024-08-15
+C0323,Bodega El Roble 0323,Centro,tiendas,2024-06-19
+C0324,Tienda La Plaza 0324,Sur,tiendas,2024-06-12
+C0325,Abarrotes La Esquina 0325,Centro,tiendas,2024-01-11
+C0326,Minimercado Santa Rosa 0326,Sur,tiendas,2023-04-15
+C0327,Bodega del Centro 0327,Centro,tiendas,2023-09-27
+C0328,Tienda La Económica 0328,Sur,tiendas,2024-01-12
+C0329,Abarrotes La Paz 0329,Centro,tiendas,2022-03-23
+C0330,Minimercado Las Flores 0330,Centro,tiendas,2022-12-23
+C0331,Bodega El Trébol 0331,Centro,tiendas,2022-10-07
+C0332,Tienda San José 0332,Sur,tiendas,2024-05-28
+C0333,Abarrotes Los Pinos 0333,Centro,tiendas,2022-05-26
+C0334,Minimercado del Sur 0334,Norte,tiendas,2021-05-12
+C0335,Bodega El Sol 0335,Sur,tiendas,2021-04-16
+C0336,Tienda del Norte 0336,Sur,tiendas,2022-04-21
+C0337,Abarrotes Don Pedro 0337,Sur,tiendas,2023-09-27
+C0338,Minimercado Doña Inés 0338,Centro,tiendas,2023-10-11
+C0339,Bodega El Roble 0339,Norte,tiendas,2023-04-14
+C0340,Tienda La Plaza 0340,Sur,tiendas,2021-07-26
+C0341,Abarrotes La Esquina 0341,Norte,tiendas,2024-04-12
+C0342,Minimercado Santa Rosa 0342,Centro,tiendas,2022-01-04
+C0343,Bodega del Centro 0343,Centro,tiendas,2021-11-23
+C0344,Tienda La Económica 0344,Centro,tiendas,2024-06-02
+C0345,Abarrotes La Paz 0345,Sur,tiendas,2023-03-31
+C0346,Minimercado Las Flores 0346,Sur,tiendas,2022-09-01
+C0347,Bodega El Trébol 0347,Sur,tiendas,2023-03-26
+C0348,Tienda San José 0348,Centro,tiendas,2024-06-29
+C0349,Abarrotes Los Pinos 0349,Norte,tiendas,2024-04-02
+C0350,Minimercado del Sur 0350,Centro,tiendas,2024-02-17
+C0351,Bodega El Sol 0351,Sur,tiendas,2023-04-08
+C0352,Tienda del Norte 0352,Norte,tiendas,2021-08-13
+C0353,Abarrotes Don Pedro 0353,Sur,tiendas,2024-09-17
+C0354,Minimercado Doña Inés 0354,Centro,tiendas,2023-03-07
+C0355,Bodega El Roble 0355,Centro,tiendas,2021-04-27
+C0356,Tienda La Plaza 0356,Norte,tiendas,2021-08-18
+C0357,Abarrotes La Esquina 0357,Centro,tiendas,2021-07-12
+C0358,Minimercado Santa Rosa 0358,Sur,tiendas,2022-12-14
+C0359,Bodega del Centro 0359,Norte,tiendas,2022-08-06
+C0360,Tienda La Económica 0360,Centro,tiendas,2023-07-03
+C0361,Abarrotes La Paz 0361,Centro,tiendas,2021-09-23
+C0362,Minimercado Las Flores 0362,Sur,tiendas,2023-04-07
+C0363,Bodega El Trébol 0363,Centro,tiendas,2021-07-30
+C0364,Tienda San José 0364,Sur,tiendas,2022-04-22
+C0365,Abarrotes Los Pinos 0365,Sur,tiendas,2024-07-02
+C0366,Minimercado del Sur 0366,Centro,tiendas,2022-02-24
+C0367,Bodega El Sol 0367,Norte,tiendas,2022-11-19
+C0368,Tienda del Norte 0368,Norte,tiendas,2022-08-20
+C0369,Abarrotes Don Pedro 0369,Norte,tiendas,2023-10-22
+C0370,Minimercado Doña Inés 0370,Norte,tiendas,2022-11-04
+C0371,Bodega El Roble 0371,Centro,tiendas,2022-10-07
+C0372,Tienda La Plaza 0372,Norte,tiendas,2022-03-07
+C0373,Abarrotes La Esquina 0373,Centro,tiendas,2021-07-29
+C0374,Minimercado Santa Rosa 0374,Centro,tiendas,2024-03-23
+C0375,Bodega del Centro 0375,Norte,tiendas,2024-09-15
+C0376,Tienda La Económica 0376,Sur,tiendas,2022-08-18
+C0377,Abarrotes La Paz 0377,Norte,tiendas,2024-01-13
+C0378,Minimercado Las Flores 0378,Centro,tiendas,2023-11-13
+C0379,Bodega El Trébol 0379,Sur,tiendas,2021-05-27
+C0380,Tienda San José 0380,Norte,tiendas,2022-08-12
+C0381,Abarrotes Los Pinos 0381,Norte,tiendas,2021-02-18
+C0382,Minimercado del Sur 0382,Sur,tiendas,2024-03-24
+C0383,Bodega El Sol 0383,Sur,tiendas,2022-05-22
+C0384,Tienda del Norte 0384,Norte,tiendas,2023-05-28
+C0385,Abarrotes Don Pedro 0385,Sur,tiendas,2021-11-17
+C0386,Minimercado Doña Inés 0386,Centro,tiendas,2022-11-04
+C0387,Bodega El Roble 0387,Sur,tiendas,2021-08-28
+C0388,Tienda La Plaza 0388,Centro,tiendas,2023-04-24
+C0389,Abarrotes La Esquina 0389,Norte,tiendas,2023-03-22
+C0390,Minimercado Santa Rosa 0390,Centro,tiendas,2021-06-09
+C0391,Bodega del Centro 0391,Sur,tiendas,2024-01-09
+C0392,Tienda La Económica 0392,Norte,tiendas,2022-06-16
+C0393,Abarrotes La Paz 0393,Centro,tiendas,2022-07-20
+C0394,Minimercado Las Flores 0394,Sur,tiendas,2021-10-25
+C0395,Bodega El Trébol 0395,Centro,tiendas,2022-08-26
+C0396,Tienda San José 0396,Sur,tiendas,2022-07-21
+C0397,Abarrotes Los Pinos 0397,Norte,tiendas,2023-07-15
+C0398,Minimercado del Sur 0398,Centro,tiendas,2023-10-09
+C0399,Bodega El Sol 0399,Sur,tiendas,2022-04-22
+C0400,Tienda del Norte 0400,Centro,tiendas,2021-10-16
+C0401,Abarrotes Don Pedro 0401,Centro,tiendas,2022-07-23
+C0402,Minimercado Doña Inés 0402,Norte,tiendas,2022-02-02
+C0403,Bodega El Roble 0403,Sur,tiendas,2022-04-29
+C0404,Tienda La Plaza 0404,Norte,tiendas,2021-12-19
+C0405,Abarrotes La Esquina 0405,Centro,tiendas,2022-05-23
+C0405,Abarrotes La Esquina 0405,Centro,tiendas,2022-05-23
+C0406,Minimercado Santa Rosa 0406,Sur,tiendas,2023-10-24
+C0407,Bodega del Centro 0407,Sur,tiendas,2024-07-16
+C0408,Tienda La Económica 0408,Sur,tiendas,2022-07-22
+C0409,Abarrotes La Paz 0409,Centro,tiendas,2022-12-03
+C0410,Minimercado Las Flores 0410,Norte,tiendas,2022-03-04
+C0411,Bodega El Trébol 0411,Sur,tiendas,2023-02-26
+C0412,Tienda San José 0412,Centro,tiendas,2023-07-23
+C0413,Abarrotes Los Pinos 0413,Norte,tiendas,2023-09-09
+C0414,Minimercado del Sur 0414,Norte,tiendas,2023-12-25
+C0415,Bodega El Sol 0415,Sur,tiendas,2024-07-19
+C0416,Tienda del Norte 0416,Norte,tiendas,2022-09-03
+C0417,Abarrotes Don Pedro 0417,Norte,tiendas,2021-02-21
+C0418,Minimercado Doña Inés 0418,Sur,tiendas,2021-11-16
+C0419,Bodega El Roble 0419,Centro,tiendas,2023-01-28
+C0420,Tienda La Plaza 0420,Centro,tiendas,2021-05-11
+C0421,Abarrotes La Esquina 0421,Norte,tiendas,2022-11-20
+C0422,Minimercado Santa Rosa 0422,Sur,tiendas,2021-06-06
+C0423,Bodega del Centro 0423,Sur,tiendas,2021-02-24
+C0424,Tienda La Económica 0424,Sur,tiendas,2021-05-25
+C0425,Abarrotes La Paz 0425,Centro,tiendas,2022-04-01
+C0426,Minimercado Las Flores 0426,Centro,tiendas,2022-11-12
+C0427,Bodega El Trébol 0427,Sur,tiendas,2024-07-13
+C0428,Tienda San José 0428,Norte,tiendas,2023-09-15
+C0429,Abarrotes Los Pinos 0429,Sur,tiendas,2022-07-01
+C0430,Minimercado del Sur 0430,Sur,tiendas,2023-11-23
+C0431,Bodega El Sol 0431,Sur,tiendas,2023-08-16
+C0432,Tienda del Norte 0432,Sur,tiendas,2023-10-17
+C0433,Abarrotes Don Pedro 0433,Centro,tiendas,2023-05-03
+C0434,Minimercado Doña Inés 0434,Norte,tiendas,2021-12-03
+C0435,Bodega El Roble 0435,Norte,tiendas,2023-10-21
+C0436,Tienda La Plaza 0436,Norte,tiendas,2024-10-20
+C0437,Abarrotes La Esquina 0437,Norte,tiendas,2022-02-28
+C0438,Minimercado Santa Rosa 0438,Norte,tiendas,2024-07-13
+C0439,Bodega del Centro 0439,Sur,tiendas,2021-11-05
+C0440,Tienda La Económica 0440,Centro,tiendas,2022-12-25
+C0441,Abarrotes La Paz 0441,Sur,tiendas,2022-12-03
+C0442,Minimercado Las Flores 0442,Sur,tiendas,2022-10-22
+C0443,Bodega El Trébol 0443,Centro,tiendas,2024-10-05
+C0444,Tienda San José 0444,Sur,tiendas,2023-03-10
+C0445,Abarrotes Los Pinos 0445,Centro,tiendas,2024-08-03
+C0446,Minimercado del Sur 0446,Sur,tiendas,2024-07-15
+C0447,Bodega El Sol 0447,Centro,tiendas,2022-06-03
+C0448,Tienda del Norte 0448,Sur,tiendas,2023-03-27
+C0449,Abarrotes Don Pedro 0449,Centro,tiendas,2024-01-26
+C0450,Minimercado Doña Inés 0450,Centro,tiendas,2021-12-20
+C0451,Bodega El Roble 0451,Norte,tiendas,2021-05-12
+C0452,Tienda La Plaza 0452,Norte,tiendas,2022-03-06
+C0453,Abarrotes La Esquina 0453,Centro,tiendas,2021-05-29
+C0454,Minimercado Santa Rosa 0454,Norte,tiendas,2021-04-10
+C0455,Bodega del Centro 0455,Norte,tiendas,2024-02-28
+C0456,Tienda La Económica 0456,Centro,tiendas,2023-11-24
+C0457,Abarrotes La Paz 0457,Norte,tiendas,2021-02-16
+C0458,Minimercado Las Flores 0458,Norte,tiendas,2022-11-23
+C0459,Bodega El Trébol 0459,Norte,tiendas,2021-03-21
+C0460,Tienda San José 0460,Sur,tiendas,2021-02-27
+C0461,Abarrotes Los Pinos 0461,Centro,tiendas,2023-02-09
+C0462,Minimercado del Sur 0462,Sur,tiendas,2024-09-19
+C0463,Bodega El Sol 0463,Centro,tiendas,2024-09-22
+C0464,Tienda del Norte 0464,Norte,tiendas,2022-05-07
+C0465,Abarrotes Don Pedro 0465,Centro,tiendas,2022-02-02
+C0466,Minimercado Doña Inés 0466,Sur,tiendas,2021-08-06
+C0467,Bodega El Roble 0467,Sur,tiendas,2023-07-01
+C0468,Tienda La Plaza 0468,Sur,tiendas,2021-02-07
+C0469,Abarrotes La Esquina 0469,Centro,tiendas,2023-10-29
+C0470,Minimercado Santa Rosa 0470,Centro,tiendas,2021-03-26
+C0471,Bodega del Centro 0471,Centro,tiendas,2023-11-18
+C0472,Tienda La Económica 0472,Centro,tiendas,2022-11-11
+C0473,Abarrotes La Paz 0473,Norte,tiendas,2023-06-27
+C0474,Minimercado Las Flores 0474,Norte,tiendas,2022-06-30
+C0475,Bodega El Trébol 0475,Norte,tiendas,2022-03-30
+C0476,Tienda San José 0476,Centro,tiendas,2023-04-11
+C0477,Abarrotes Los Pinos 0477,Norte,tiendas,2023-05-11
+C0478,Minimercado del Sur 0478,Sur,tiendas,2021-02-13
+C0479,Bodega El Sol 0479,Centro,tiendas,2023-09-04
+C0480,Tienda del Norte 0480,Norte,tiendas,2023-06-12
+C0481,Abarrotes Don Pedro 0481,Centro,tiendas,2022-08-23
+C0482,Minimercado Doña Inés 0482,Sur,tiendas,2022-07-01
+C0483,Bodega El Roble 0483,Centro,tiendas,2021-02-28
+C0484,Tienda La Plaza 0484,Sur,tiendas,2024-05-23
+C0485,Abarrotes La Esquina 0485,Norte,tiendas,2021-03-20
+C0486,Minimercado Santa Rosa 0486,Sur,tiendas,2022-03-26
+C0487,Bodega del Centro 0487,Norte,tiendas,2021-03-23
+C0488,Tienda La Económica 0488,Norte,tiendas,2023-12-21
+C0489,Abarrotes La Paz 0489,Sur,tiendas,2021-11-15
+C0490,Minimercado Las Flores 0490,Sur,tiendas,2021-11-23
+C0491,Bodega El Trébol 0491,Sur,tiendas,2023-06-28
+C0492,Tienda San José 0492,Sur,tiendas,2022-01-03
+C0493,Abarrotes Los Pinos 0493,Centro,tiendas,2023-09-23
+C0494,Minimercado del Sur 0494,Sur,tiendas,2022-10-28
+C0495,Bodega El Sol 0495,Norte,tiendas,2022-07-30
+C0496,Tienda del Norte 0496,Sur,tiendas,2022-11-28
+C0497,Abarrotes Don Pedro 0497,Centro,tiendas,2022-11-17
+C0498,Minimercado Doña Inés 0498,Sur,tiendas,2024-08-24
+C0499,Bodega El Roble 0499,Centro,tiendas,2024-01-27
+C0500,Tienda La Plaza 0500,Centro,tiendas,2022-01-17
+C0501,Abarrotes La Esquina 0501,Centro,tiendas,2024-02-03
+C0502,Minimercado Santa Rosa 0502,Centro,tiendas,2023-10-25
+C0503,Bodega del Centro 0503,Sur,tiendas,2021-02-23
+C0504,Tienda La Económica 0504,Sur,tiendas,2022-09-25
+C0505,Abarrotes La Paz 0505,Centro,tiendas,2022-10-20
+C0506,Minimercado Las Flores 0506,Sur,tiendas,2022-06-09
+C0507,Bodega El Trébol 0507,Norte,tiendas,2021-05-10
+C0508,Tienda San José 0508,Sur,tiendas,2022-10-06
+C0509,Abarrotes Los Pinos 0509,Sur,tiendas,2024-02-15
+C0510,Minimercado del Sur 0510,Norte,tiendas,2021-09-28
+C0511,Bodega El Sol 0511,Norte,tiendas,2023-06-24
+C0512,Tienda del Norte 0512,Centro,tiendas,2022-12-08
+C0513,Abarrotes Don Pedro 0513,Norte,tiendas,2023-07-18
+C0514,Minimercado Doña Inés 0514,Sur,tiendas,2023-01-17
+C0515,Bodega El Roble 0515,Norte,tiendas,2023-07-02
+C0516,Tienda La Plaza 0516,Sur,tiendas,2022-01-19
+C0517,Abarrotes La Esquina 0517,Norte,tiendas,2023-09-03
+C0518,Minimercado Santa Rosa 0518,Sur,tiendas,2023-11-29
+C0519,Bodega del Centro 0519,Sur,tiendas,2024-07-03
+C0520,Tienda La Económica 0520,Norte,tiendas,2022-03-25
+C0521,Abarrotes La Paz 0521,Centro,tiendas,2023-11-28
+C0522,Minimercado Las Flores 0522,Centro,tiendas,2024-02-22
+C0523,Bodega El Trébol 0523,Sur,tiendas,2021-02-04
+C0524,Tienda San José 0524,Sur,tiendas,2021-08-30
+C0525,Abarrotes Los Pinos 0525,Sur,tiendas,2023-06-02
+C0526,Minimercado del Sur 0526,Sur,tiendas,2023-08-30
+C0527,Bodega El Sol 0527,Norte,tiendas,2023-09-16
+C0528,Tienda del Norte 0528,Norte,tiendas,2023-10-15
+C0529,Abarrotes Don Pedro 0529,Sur,tiendas,2021-10-31
+C0530,Minimercado Doña Inés 0530,Norte,tiendas,2021-12-02
+C0531,Hogar El Roble 0531,Norte,en línea,2021-07-12
+C0532,Hogar La Plaza 0532,Centro,en línea,2021-04-23
+C0533,Hogar La Esquina 0533,Sur,en línea,2022-05-11
+C0534,Hogar Santa Rosa 0534,Norte,en línea,2024-02-23
+C0535,Hogar del Centro 0535,Norte,en línea,2024-01-04
+C0536,Hogar La Económica 0536,Centro,en línea,2022-08-16
+C0537,Hogar La Paz 0537,Norte,en línea,2021-04-09
+C0538,Hogar Las Flores 0538,Sur,en línea,2021-07-06
+C0539,Hogar El Trébol 0539,Norte,en línea,2023-08-07
+C0540,Hogar San José 0540,Norte,en línea,2023-02-21
+C0541,Hogar Los Pinos 0541,Norte,en línea,2023-05-05
+C0542,Hogar del Sur 0542,Sur,en línea,2024-08-17
+C0543,Hogar El Sol 0543,Centro,en línea,2024-03-24
+C0544,Hogar del Norte 0544,Centro,en línea,2024-10-22
+C0545,Hogar Don Pedro 0545,Centro,en línea,2022-01-02
+C0546,Hogar Doña Inés 0546,Norte,en línea,2022-08-20
+C0547,Hogar El Roble 0547,Centro,en línea,2022-01-03
+C0548,Hogar La Plaza 0548,Sur,en línea,2024-02-12
+C0549,Hogar La Esquina 0549,Norte,en línea,2023-09-01
+C0550,Hogar Santa Rosa 0550,Sur,en línea,2023-01-11
+C0551,Hogar del Centro 0551,Centro,en línea,2023-12-04
+C0552,Hogar La Económica 0552,Sur,en línea,2024-09-07
+C0553,Hogar La Paz 0553,Norte,en línea,2023-07-29
+C0554,Hogar Las Flores 0554,Norte,en línea,2023-03-23
+C0555,Hogar El Trébol 0555,Sur,en línea,2022-01-31
+C0556,Hogar San José 0556,Centro,en línea,2022-09-06
+C0557,Hogar Los Pinos 0557,Norte,en línea,2023-04-08
+C0558,Hogar del Sur 0558,Centro,en línea,2023-07-21
+C0559,Hogar El Sol 0559,Norte,en línea,2021-04-14
+C0560,Hogar del Norte 0560,Centro,en línea,2022-06-25
+C0561,Hogar Don Pedro 0561,Norte,en línea,2023-10-30
+C0562,Hogar Doña Inés 0562,Sur,en línea,2022-01-13
+C0563,Hogar El Roble 0563,Norte,en línea,2021-07-02
+C0564,Hogar La Plaza 0564,Centro,en línea,2024-04-12
+C0565,Hogar La Esquina 0565,Centro,en línea,2024-03-25
+C0566,Hogar Santa Rosa 0566,Centro,en línea,2021-11-28
+C0567,Hogar del Centro 0567,Centro,en línea,2021-12-23
+C0568,Hogar La Económica 0568,Centro,en línea,2024-06-28
+C0569,Hogar La Paz 0569,Sur,en línea,2024-10-06
+C0570,Hogar Las Flores 0570,Norte,en línea,2024-10-13
+C0571,Hogar El Trébol 0571,Centro,en línea,2023-11-09
+C0572,Hogar San José 0572,Centro,en línea,2023-02-05
+C0573,Hogar Los Pinos 0573,Sur,en línea,2022-02-05
+C0574,Hogar del Sur 0574,Norte,en línea,2021-08-08
+C0575,Hogar El Sol 0575,Centro,en línea,2021-07-05
+C0576,Hogar del Norte 0576,Norte,en línea,2023-12-24
+C0577,Hogar Don Pedro 0577,Centro,en línea,2021-10-24
+C0578,Hogar Doña Inés 0578,Centro,en línea,2022-02-21
+C0579,Hogar El Roble 0579,Norte,en línea,2023-09-10
+C0580,Hogar La Plaza 0580,Sur,en línea,2022-07-27
+C0581,Hogar La Esquina 0581,Sur,en línea,2021-06-30
+C0582,Hogar Santa Rosa 0582,Sur,en línea,2022-01-12
+C0583,Hogar del Centro 0583,Centro,en línea,2022-07-25
+C0584,Hogar La Económica 0584,Sur,en línea,2022-04-05
+C0585,Hogar La Paz 0585,Sur,en línea,2024-08-12
+C0586,Hogar Las Flores 0586,Centro,en línea,2022-06-19
+C0587,Hogar El Trébol 0587,Norte,en línea,2022-11-13
+C0588,Hogar San José 0588,Sur,en línea,2023-06-15
+C0589,Hogar Los Pinos 0589,Sur,en línea,2023-04-15
+C0590,Hogar del Sur 0590,Norte,en línea,2024-07-12
+C0591,Bodega El Sol 0591,Centro,tiendas,2024-12-19
+C0592,Tienda del Norte 0592,Centro,tiendas,2024-12-10
+C0593,Abarrotes Don Pedro 0593,Centro,tiendas,2024-12-24
+C0594,Minimercado Doña Inés 0594,Norte,tiendas,2024-12-09
+C0595,Bodega El Roble 0595,Norte,tiendas,2024-12-21
+C0596,Tienda La Plaza 0596,Centro,tiendas,2024-12-26
+C0597,Abarrotes La Esquina 0597,Centro,tiendas,2024-12-17
+C0598,Minimercado Santa Rosa 0598,Centro,tiendas,2024-12-14
+C0599,Hogar del Centro 0599,Centro,en línea,2024-12-19
+C0600,Hogar La Económica 0600,Sur,en línea,2024-12-10
+C0601,Hogar La Paz 0601,Norte,en línea,2024-12-10
+C0602,Hogar Las Flores 0602,Norte,en línea,2024-12-20
+C0603,Hogar El Trébol 0603,Norte,en línea,2024-12-01
+C0604,Hogar San José 0604,Norte,en línea,2024-12-06
+C0605,Hogar Los Pinos 0605,Norte,en línea,2024-12-28
+C0606,Hogar del Sur 0606,Centro,en línea,2024-12-27
+C0607,Bodega El Sol 0607,Sur,tiendas,2025-01-22
+C0608,Tienda del Norte 0608,Centro,tiendas,2025-01-02
+C0609,Abarrotes Don Pedro 0609,Norte,tiendas,2025-01-22
+C0610,Minimercado Doña Inés 0610,Sur,tiendas,2025-01-15
+C0611,Bodega El Roble 0611,Norte,tiendas,2025-01-11
+C0612,Tienda La Plaza 0612,Sur,tiendas,2025-01-11
+C0613,Abarrotes La Esquina 0613,Norte,tiendas,2025-01-27
+C0614,Minimercado Santa Rosa 0614,Centro,tiendas,2025-01-23
+C0615,Hogar del Centro 0615,Sur,en línea,2025-01-18
+C0616,Hogar La Económica 0616,Norte,en línea,2025-01-10
+C0617,Abarrotes La Paz 0617,Centro,tiendas,2025-02-19
+C0618,Minimercado Las Flores 0618,Sur,tiendas,2025-02-08
+C0619,Bodega El Trébol 0619,Centro,tiendas,2025-02-08
+C0620,Tienda San José 0620,Centro,tiendas,2025-02-03
+C0621,Abarrotes Los Pinos 0621,Norte,tiendas,2025-02-14
+C0622,Minimercado del Sur 0622,Sur,tiendas,2025-02-20
+C0623,Bodega El Sol 0623,Sur,tiendas,2025-02-20
+C0624,Tienda del Norte 0624,Norte,tiendas,2025-02-05
+C0625,Abarrotes Don Pedro 0625,Norte,tiendas,2025-02-19
+C0626,Minimercado Doña Inés 0626,Norte,tiendas,2025-02-21
+C0627,Bodega El Roble 0627,Norte,tiendas,2025-02-22
+C0628,Tienda La Plaza 0628,Centro,tiendas,2025-02-25
+C0629,Hogar La Esquina 0629,Norte,en línea,2025-02-12
+C0630,Hogar Santa Rosa 0630,Centro,en línea,2025-02-18
+C0631,Hogar del Centro 0631,Centro,en línea,2025-02-23
+C0632,Hogar La Económica 0632,Sur,en línea,2025-02-27
+C0633,Hogar La Paz 0633,Centro,en línea,2025-02-04
+C0634,Hogar Las Flores 0634,Norte,en línea,2025-02-07
+C0635,Bodega El Trébol 0635,Norte,tiendas,2025-03-13
+C0636,Tienda San José 0636,Sur,tiendas,2025-03-19
+C0637,Abarrotes Los Pinos 0637,Centro,tiendas,2025-03-01
+C0638,Minimercado del Sur 0638,Sur,tiendas,2025-03-16
+C0639,Bodega El Sol 0639,Centro,tiendas,2025-03-06
+C0640,Tienda del Norte 0640,Centro,tiendas,2025-03-25
+C0641,Abarrotes Don Pedro 0641,Sur,tiendas,2025-03-24
+C0642,Hogar Doña Inés 0642,Sur,en línea,2025-03-03
+C0643,Hogar El Roble 0643,Norte,en línea,2025-03-16
+C0644,Hogar La Plaza 0644,Sur,en línea,2025-03-02
+C0645,Hogar La Esquina 0645,Norte,en línea,2025-03-09
+C0646,Minimercado Santa Rosa 0646,Norte,tiendas,2025-03-17
+C0647,Bodega del Centro 0647,Centro,tiendas,2025-03-15
+C0648,Tienda La Económica 0648,Norte,tiendas,2025-03-19
+C0649,Abarrotes La Paz 0649,Sur,tiendas,2025-03-04
+C0650,Minimercado Las Flores 0650,Sur,tiendas,2025-03-13
+C0651,Bodega El Trébol 0651,Sur,tiendas,2025-03-06
+C0652,Tienda San José 0652,Centro,tiendas,2025-03-20
+C0653,Abarrotes Los Pinos 0653,Norte,tiendas,2025-03-15
+C0654,Minimercado del Sur 0654,Norte,tiendas,2025-03-24
+C0655,Bodega El Sol 0655,Centro,tiendas,2025-03-03
+C0656,Tienda del Norte 0656,Norte,tiendas,2025-03-03
+C0657,Abarrotes Don Pedro 0657,Norte,tiendas,2025-03-24
+C0658,Minimercado Doña Inés 0658,Sur,tiendas,2025-03-24
+C0659,Bodega El Roble 0659,Norte,tiendas,2025-03-23
+C0660,Tienda La Plaza 0660,Norte,tiendas,2025-03-10
+C0661,Abarrotes La Esquina 0661,Norte,tiendas,2025-03-05
+C0662,Minimercado Santa Rosa 0662,Norte,tiendas,2025-03-01
+C0663,Bodega del Centro 0663,Centro,tiendas,2025-03-13
+C0664,Tienda La Económica 0664,Centro,tiendas,2025-03-28
+C0665,Abarrotes La Paz 0665,Norte,tiendas,2025-03-05
+C0666,Minimercado Las Flores 0666,Centro,tiendas,2025-03-02
+C0667,Bodega El Trébol 0667,Norte,tiendas,2025-03-21
+C0668,Tienda San José 0668,Norte,tiendas,2025-03-10
+C0669,Abarrotes Los Pinos 0669,Sur,tiendas,2025-03-02
+C0670,Minimercado del Sur 0670,Norte,tiendas,2025-03-22
+C0671,Bodega El Sol 0671,Norte,tiendas,2025-03-22
+C0672,Tienda del Norte 0672,Norte,tiendas,2025-03-11
+C0673,Abarrotes Don Pedro 0673,Sur,tiendas,2025-03-13
+C0674,Minimercado Doña Inés 0674,Norte,tiendas,2025-03-09
+C0675,Bodega El Roble 0675,Norte,tiendas,2025-03-20
+C0676,Tienda La Plaza 0676,Centro,tiendas,2025-03-23
+C0677,Abarrotes La Esquina 0677,Norte,tiendas,2025-03-01
+C0678,Minimercado Santa Rosa 0678,Sur,tiendas,2025-03-22
+C0679,Bodega del Centro 0679,Centro,tiendas,2025-03-27
+C0680,Tienda La Económica 0680,Norte,tiendas,2025-03-22
+C0681,Abarrotes La Paz 0681,Centro,tiendas,2025-03-08
+C0682,Minimercado Las Flores 0682,Norte,tiendas,2025-03-04
+C0683,Bodega El Trébol 0683,Sur,tiendas,2025-03-18
+C0684,Tienda San José 0684,Centro,tiendas,2025-03-25
+C0685,Abarrotes Los Pinos 0685,Centro,tiendas,2025-03-28
+C0686,Minimercado del Sur 0686,Norte,tiendas,2025-03-20
+C0687,Bodega El Sol 0687,Centro,tiendas,2025-03-01
+C0688,Tienda del Norte 0688,Centro,tiendas,2025-03-05
+C0689,Abarrotes Don Pedro 0689,Centro,tiendas,2025-03-26
+C0690,Minimercado Doña Inés 0690,Norte,tiendas,2025-03-20
+C0691,Bodega El Roble 0691,Norte,tiendas,2025-03-23
+C0692,Tienda La Plaza 0692,Norte,tiendas,2025-03-26
+C0693,Abarrotes La Esquina 0693,Centro,tiendas,2025-03-22
+C0694,Minimercado Santa Rosa 0694,Sur,tiendas,2025-03-03
+C0695,Bodega del Centro 0695,Centro,tiendas,2025-03-18
+C0696,Tienda La Económica 0696,Sur,tiendas,2025-03-19
+C0697,Abarrotes La Paz 0697,Centro,tiendas,2025-03-01
+C0698,Minimercado Las Flores 0698,Sur,tiendas,2025-03-27
+C0699,Bodega El Trébol 0699,Norte,tiendas,2025-03-18
+C0700,Tienda San José 0700,Centro,tiendas,2025-03-28
+C0701,Abarrotes Los Pinos 0701,Centro,tiendas,2025-03-18
+C0702,Minimercado del Sur 0702,Norte,tiendas,2025-03-20
+C0703,Bodega El Sol 0703,Sur,tiendas,2025-03-16
+C0704,Tienda del Norte 0704,Sur,tiendas,2025-03-08
+C0705,Abarrotes Don Pedro 0705,Centro,tiendas,2025-03-28
+C0706,Minimercado Doña Inés 0706,Centro,tiendas,2025-04-04
+C0707,Bodega El Roble 0707,Norte,tiendas,2025-04-16
+C0708,Tienda La Plaza 0708,Norte,tiendas,2025-04-09
+C0709,Abarrotes La Esquina 0709,Norte,tiendas,2025-04-03
+C0710,Minimercado Santa Rosa 0710,Sur,tiendas,2025-04-01
+C0711,Bodega del Centro 0711,Sur,tiendas,2025-04-28
+C0712,Tienda La Económica 0712,Norte,tiendas,2025-04-10
+C0713,Abarrotes La Paz 0713,Centro,tiendas,2025-04-02
+C0713,Abarrotes La Paz 0713,Centro,tiendas,2025-04-02
+C0714,Minimercado Las Flores 0714,Centro,tiendas,2025-04-17
+C0715,Bodega El Trébol 0715,Norte,tiendas,2025-04-11
+C0716,Tienda San José 0716,Centro,tiendas,2025-04-24
+C0717,Hogar Los Pinos 0717,Sur,en línea,2025-04-09
+C0718,Minimercado del Sur 0718,Centro,tiendas,2025-05-06
+C0719,Bodega El Sol 0719,Norte,tiendas,2025-05-05
+C0720,Tienda del Norte 0720,Sur,tiendas,2025-05-03
+C0721,Abarrotes Don Pedro 0721,Norte,tiendas,2025-05-21
+C0722,Minimercado Doña Inés 0722,Norte,tiendas,2025-05-11
+C0723,Bodega El Roble 0723,Centro,tiendas,2025-05-23
+C0724,Tienda La Plaza 0724,Centro,tiendas,2025-05-03
+C0725,Abarrotes La Esquina 0725,Centro,tiendas,2025-05-18
+C0726,Hogar Santa Rosa 0726,Norte,en línea,2025-05-28
+C0727,Hogar del Centro 0727,Norte,en línea,2025-05-01
+C0728,Hogar La Económica 0728,Centro,en línea,2025-05-20
+C0729,Hogar La Paz 0729,Centro,en línea,2025-05-21
+C0730,Hogar Las Flores 0730,Sur,en línea,2025-05-09
+C0731,Bodega El Trébol 0731,Centro,tiendas,2025-06-18
+C0732,Tienda San José 0732,Centro,tiendas,2025-06-10
+C0733,Abarrotes Los Pinos 0733,Norte,tiendas,2025-06-12
+C0734,Minimercado del Sur 0734,Sur,tiendas,2025-06-21
+C0735,Bodega El Sol 0735,Centro,tiendas,2025-06-24
+C0736,Hogar del Norte 0736,Sur,en línea,2025-06-03
+C0737,Hogar Don Pedro 0737,Sur,en línea,2025-06-12
+C0738,Hogar Doña Inés 0738,Norte,en línea,2025-06-05
+C0739,Hogar El Roble 0739,Centro,en línea,2025-06-16
+C0740,Hogar La Plaza 0740,Norte,en línea,2025-06-07
+C0741,Abarrotes La Esquina 0741,Centro,tiendas,2025-07-26
+C0742,Minimercado Santa Rosa 0742,Sur,tiendas,2025-07-15
+C0743,Bodega del Centro 0743,Norte,tiendas,2025-07-15
+C0744,Tienda La Económica 0744,Centro,tiendas,2025-07-20
+C0745,Abarrotes La Paz 0745,Norte,tiendas,2025-07-17
+C0746,Minimercado Las Flores 0746,Sur,tiendas,2025-07-04
+C0747,Bodega El Trébol 0747,Sur,tiendas,2025-07-04
+C0748,Tienda San José 0748,Norte,tiendas,2025-07-12
+C0749,Abarrotes Los Pinos 0749,Norte,tiendas,2025-07-22
+C0750,Minimercado del Sur 0750,Norte,tiendas,2025-07-18
+C0751,Bodega El Sol 0751,Sur,tiendas,2025-07-13
+C0752,Tienda del Norte 0752,Centro,tiendas,2025-07-12
+C0753,Abarrotes Don Pedro 0753,Norte,tiendas,2025-07-05
+C0754,Hogar Doña Inés 0754,Norte,en línea,2025-07-07
+C0755,Hogar El Roble 0755,Sur,en línea,2025-07-03
+C0756,Hogar La Plaza 0756,Centro,en línea,2025-07-18
+C0757,Hogar La Esquina 0757,Norte,en línea,2025-07-12
+C0758,Hogar Santa Rosa 0758,Sur,en línea,2025-07-22
+C0759,Bodega del Centro 0759,Sur,tiendas,2025-08-05
+C0760,Tienda La Económica 0760,Norte,tiendas,2025-08-04
+C0761,Abarrotes La Paz 0761,Sur,tiendas,2025-08-06
+C0762,Minimercado Las Flores 0762,Centro,tiendas,2025-08-25
+C0763,Bodega El Trébol 0763,Centro,tiendas,2025-08-24
+C0764,Tienda San José 0764,Sur,tiendas,2025-08-09
+C0765,Abarrotes Los Pinos 0765,Sur,tiendas,2025-08-12
+C0766,Minimercado del Sur 0766,Centro,tiendas,2025-08-05
+C0767,Bodega El Sol 0767,Norte,tiendas,2025-08-23
+C0768,Hogar del Norte 0768,Sur,en línea,2025-08-26
+C0769,Hogar Don Pedro 0769,Centro,en línea,2025-08-24
+C0770,Hogar Doña Inés 0770,Sur,en línea,2025-08-06
+C0771,Hogar El Roble 0771,Norte,en línea,2025-08-02
+C0772,Hogar La Plaza 0772,Sur,en línea,2025-08-16
+C0773,Hogar La Esquina 0773,Norte,en línea,2025-08-19
+C0774,Hogar Santa Rosa 0774,Sur,en línea,2025-08-17
+C0775,Hogar del Centro 0775,Sur,en línea,2025-08-12
+C0776,Hogar La Económica 0776,Centro,en línea,2025-08-24
+C0777,Hogar La Paz 0777,Centro,en línea,2025-08-21
+C0778,Hogar Las Flores 0778,Centro,en línea,2025-08-07
+C0779,Bodega El Trébol 0779,Norte,tiendas,2025-09-17
+C0780,Tienda San José 0780,Norte,tiendas,2025-09-07
+C0781,Abarrotes Los Pinos 0781,Centro,tiendas,2025-09-01
+C0782,Minimercado del Sur 0782,Norte,tiendas,2025-09-08
+C0783,Hogar El Sol 0783,Sur,en línea,2025-09-25
+C0784,Hogar del Norte 0784,Norte,en línea,2025-09-08
+C0785,Hogar Don Pedro 0785,Sur,en línea,2025-09-01
+C0786,Hogar Doña Inés 0786,Sur,en línea,2025-09-11
+C0787,Hogar El Roble 0787,Centro,en línea,2025-09-15
+C0788,Tienda La Plaza 0788,Centro,tiendas,2025-10-21
+C0789,Abarrotes La Esquina 0789,Sur,tiendas,2025-10-23
+C0790,Minimercado Santa Rosa 0790,Norte,tiendas,2025-10-21
+C0791,Bodega del Centro 0791,Sur,tiendas,2025-10-18
+C0792,Tienda La Económica 0792,Norte,tiendas,2025-10-13
+C0793,Abarrotes La Paz 0793,Sur,tiendas,2025-10-12
+C0794,Minimercado Las Flores 0794,Centro,tiendas,2025-10-20
+C0795,Bodega El Trébol 0795,Centro,tiendas,2025-10-26
+C0796,Tienda San José 0796,Norte,tiendas,2025-10-04
+C0797,Abarrotes Los Pinos 0797,Sur,tiendas,2025-10-02
+C0798,Hogar del Sur 0798,Centro,en línea,2025-10-08
+C0799,Hogar El Sol 0799,Centro,en línea,2025-10-12
+C0800,Hogar del Norte 0800,Centro,en línea,2025-10-07
+C0801,Hogar Don Pedro 0801,Centro,en línea,2025-10-28
+C0802,Hogar Doña Inés 0802,Sur,en línea,2025-10-23
+C0803,Hogar El Roble 0803,Norte,en línea,2025-10-18
+C0804,Tienda La Plaza 0804,Norte,tiendas,2025-11-21
+C0805,Abarrotes La Esquina 0805,Norte,tiendas,2025-11-01
+C0806,Minimercado Santa Rosa 0806,Sur,tiendas,2025-11-13
+C0807,Bodega del Centro 0807,Norte,tiendas,2025-11-22
+C0808,Tienda La Económica 0808,Centro,tiendas,2025-11-02
+C0809,Abarrotes La Paz 0809,Sur,tiendas,2025-11-09
+C0810,Hogar Las Flores 0810,Centro,en línea,2025-11-20
+C0811,Hogar El Trébol 0811,Centro,en línea,2025-11-17
+C0812,Hogar San José 0812,Sur,en línea,2025-11-28
+C0813,Abarrotes Los Pinos 0813,Norte,tiendas,2025-12-25
+C0814,Minimercado del Sur 0814,Norte,tiendas,2025-12-05
+C0815,Bodega El Sol 0815,Sur,tiendas,2025-12-13
+C0816,Tienda del Norte 0816,Centro,tiendas,2025-12-03
+C0817,Abarrotes Don Pedro 0817,Sur,tiendas,2025-12-16
+C0818,Minimercado Doña Inés 0818,Centro,tiendas,2025-12-18
+C0819,Bodega El Roble 0819,Centro,tiendas,2025-12-05
+C0820,Hogar La Plaza 0820,Centro,en línea,2025-12-27
+C0821,Hogar La Esquina 0821,Centro,en línea,2025-12-01
+C0822,Minimercado Santa Rosa 0822,Sur,tiendas,2026-01-20
+C0823,Bodega del Centro 0823,Norte,tiendas,2026-01-11
+C0824,Tienda La Económica 0824,Norte,tiendas,2026-01-03
+C0825,Abarrotes La Paz 0825,Norte,tiendas,2026-01-22
+C0826,Minimercado Las Flores 0826,Centro,tiendas,2026-01-27
+C0827,Bodega El Trébol 0827,Norte,tiendas,2026-01-11
+C0828,Hogar San José 0828,Norte,en línea,2026-01-11
+C0829,Hogar Los Pinos 0829,Centro,en línea,2026-01-19
+C0830,Hogar del Sur 0830,Sur,en línea,2026-01-17
+C0831,Bodega El Sol 0831,Centro,tiendas,2026-02-18
+C0832,Tienda del Norte 0832,Centro,tiendas,2026-02-27
+C0833,Abarrotes Don Pedro 0833,Centro,tiendas,2026-02-13
+C0834,Minimercado Doña Inés 0834,Sur,tiendas,2026-02-22
+C0835,Hogar El Roble 0835,Norte,en línea,2026-02-27
+C0836,Hogar La Plaza 0836,Centro,en línea,2026-02-23
+C0837,Hogar La Esquina 0837,Norte,en línea,2026-02-27
+C0838,Hogar Santa Rosa 0838,Norte,en línea,2026-02-02
+C0839,Bodega del Centro 0839,Norte,tiendas,2026-03-21
+C0840,Tienda La Económica 0840,Norte,tiendas,2026-03-07
+C0841,Abarrotes La Paz 0841,Norte,tiendas,2026-03-13
+C0842,Minimercado Las Flores 0842,Norte,tiendas,2026-03-02
+C0843,Bodega El Trébol 0843,Sur,tiendas,2026-03-14
+C0844,Tienda San José 0844,Centro,tiendas,2026-03-02
+C0845,Abarrotes Los Pinos 0845,Centro,tiendas,2026-03-22
+C0846,Minimercado del Sur 0846,Norte,tiendas,2026-03-22
+C0847,Bodega El Sol 0847,Sur,tiendas,2026-03-23
+C0848,Tienda del Norte 0848,Sur,tiendas,2026-03-19
+C0849,Hogar Don Pedro 0849,Sur,en línea,2026-03-14
+C0850,Hogar Doña Inés 0850,Centro,en línea,2026-03-12
+C0851,Hogar El Roble 0851,Centro,en línea,2026-03-27
+C0852,Hogar La Plaza 0852,Norte,en línea,2026-03-06
+C0853,Abarrotes La Esquina 0853,Norte,tiendas,2026-04-12
+C0854,Minimercado Santa Rosa 0854,Norte,tiendas,2026-04-07
+C0855,Bodega del Centro 0855,Centro,tiendas,2026-04-15
+C0856,Tienda La Económica 0856,Centro,tiendas,2026-04-08
+C0857,Abarrotes La Paz 0857,Norte,tiendas,2026-04-25
+C0858,Minimercado Las Flores 0858,Norte,tiendas,2026-04-02
+C0859,Hogar El Trébol 0859,Norte,en línea,2026-04-01
+C0860,Hogar San José 0860,Norte,en línea,2026-04-22
+C0861,Hogar Los Pinos 0861,Norte,en línea,2026-04-06
+C0862,Hogar del Sur 0862,Centro,en línea,2026-04-18
+C0863,Hogar El Sol 0863,Centro,en línea,2026-04-24
+C0864,Tienda del Norte 0864,Centro,tiendas,2026-05-06
+C0865,Abarrotes Don Pedro 0865,Norte,tiendas,2026-05-07
+C0866,Minimercado Doña Inés 0866,Norte,tiendas,2026-05-01
+C0867,Hogar El Roble 0867,Centro,en línea,2026-05-28
+C0868,Hogar La Plaza 0868,Centro,en línea,2026-05-19
+C0869,Hogar La Esquina 0869,Sur,en línea,2026-05-26
+C0870,Hogar Santa Rosa 0870,Norte,en línea,2026-05-25
+C0871,Hogar del Centro 0871,Norte,en línea,2026-05-20
+C0872,Tienda La Económica 0872,Sur,tiendas,2026-06-18
+C0873,Abarrotes La Paz 0873,Centro,tiendas,2026-06-16
+C0874,Minimercado Las Flores 0874,Centro,tiendas,2026-06-05
+C0875,Bodega El Trébol 0875,Norte,tiendas,2026-06-20
+C0876,Tienda San José 0876,Centro,tiendas,2026-06-25
+C0877,Abarrotes Los Pinos 0877,Centro,tiendas,2026-06-14
+C0878,Minimercado del Sur 0878,Norte,tiendas,2026-06-27
+C0879,Bodega El Sol 0879,Sur,tiendas,2026-06-21
+C0880,Tienda del Norte 0880,Centro,tiendas,2026-06-28
+C0881,Abarrotes Don Pedro 0881,Sur,tiendas,2026-06-20
+C0882,Minimercado Doña Inés 0882,Sur,tiendas,2026-06-08
+C0883,Hogar El Roble 0883,Norte,en línea,2026-06-16
+C0884,Hogar La Plaza 0884,Sur,en línea,2026-06-18
+C0885,Abarrotes La Esquina 0885,Sur,tiendas,2026-07-09
+C0886,Minimercado Santa Rosa 0886,Centro,tiendas,2026-07-09
+C0887,Bodega del Centro 0887,Sur,tiendas,2026-07-17
+C0888,Tienda La Económica 0888,Centro,tiendas,2026-07-07
+C0889,Abarrotes La Paz 0889,Centro,tiendas,2026-07-27
+C0890,Minimercado Las Flores 0890,Norte,tiendas,2026-07-05
+C0891,Bodega El Trébol 0891,Sur,tiendas,2026-07-04
+C0892,Tienda San José 0892,Norte,tiendas,2026-07-01
+C0893,Abarrotes Los Pinos 0893,Centro,tiendas,2026-07-19
+C0894,Hogar del Sur 0894,Sur,en línea,2026-07-18
+C0895,Hogar El Sol 0895,Sur,en línea,2026-07-09
+C0896,Tienda del Norte 0896,Norte,tiendas,2026-08-03
+C0897,Abarrotes Don Pedro 0897,Centro,tiendas,2026-08-07
+C0897,Abarrotes Don Pedro 0897,Centro,tiendas,2026-08-07
+C0898,Minimercado Doña Inés 0898,Norte,tiendas,2026-08-18
+C0899,Bodega El Roble 0899,Centro,tiendas,2026-08-09
+C0900,Tienda La Plaza 0900,Norte,tiendas,2026-08-10
+C0901,Abarrotes La Esquina 0901,Sur,tiendas,2026-08-13
+C0902,Minimercado Santa Rosa 0902,Norte,tiendas,2026-08-18
+C0903,Bodega del Centro 0903,Norte,tiendas,2026-08-26
+C0904,Tienda La Económica 0904,Norte,tiendas,2026-08-23
+C0905,Abarrotes La Paz 0905,Norte,tiendas,2026-08-01
+C0906,Minimercado Las Flores 0906,Centro,tiendas,2026-09-17
+C0907,Bodega El Trébol 0907,Sur,tiendas,2026-09-25
+C0908,Tienda San José 0908,Centro,tiendas,2026-09-09
+C0909,Abarrotes Los Pinos 0909,Centro,tiendas,2026-09-25
+C0910,Minimercado del Sur 0910,Norte,tiendas,2026-09-01
+C0911,Bodega El Sol 0911,Centro,tiendas,2026-09-26
+C0912,Tienda del Norte 0912,Norte,tiendas,2026-09-12
+C0913,Abarrotes Don Pedro 0913,Norte,tiendas,2026-09-10
+C0914,Minimercado Doña Inés 0914,Centro,tiendas,2026-09-26
+C0915,Bodega El Roble 0915,Centro,tiendas,2026-09-20
+C0918,Hogar Santa Rosa 0918,Centro,en línea,2026-09-06
+C0919,Bodega del Centro 0919,Centro,tiendas,2026-10-24
+C0920,Tienda La Económica 0920,Norte,tiendas,2026-10-11
+C0921,Abarrotes La Paz 0921,Norte,tiendas,2026-10-15
+C0922,Minimercado Las Flores 0922,Centro,tiendas,2026-10-08
+C0923,Bodega El Trébol 0923,Centro,tiendas,2026-10-11
+C0924,Tienda San José 0924,Norte,tiendas,2026-10-11
+C0925,Abarrotes Los Pinos 0925,Norte,tiendas,2026-10-19
+C0926,Minimercado del Sur 0926,Centro,tiendas,2026-10-12
+C0927,Bodega El Sol 0927,Sur,tiendas,2026-10-03
+C0928,Tienda del Norte 0928,Centro,tiendas,2026-10-28
+C0929,Abarrotes Don Pedro 0929,Norte,tiendas,2026-10-11
+C0932,Tienda La Plaza 0932,Norte,tiendas,2026-11-23
+C0933,Abarrotes La Esquina 0933,Norte,tiendas,2026-11-06
+C0934,Minimercado Santa Rosa 0934,Norte,tiendas,2026-11-23
+C0935,Bodega del Centro 0935,Sur,tiendas,2026-11-17
+C0936,Tienda La Económica 0936,Centro,tiendas,2026-11-06
+C0937,Abarrotes La Paz 0937,Norte,tiendas,2026-11-10
+C0938,Minimercado Las Flores 0938,Norte,tiendas,2026-11-05
+C0939,Bodega El Trébol 0939,Norte,tiendas,2026-11-18
+C0940,Tienda San José 0940,Centro,tiendas,2026-11-17
+C0941,Abarrotes Los Pinos 0941,Centro,tiendas,2026-11-23
+C0946,Minimercado Doña Inés 0946,Sur,tiendas,2024-01-15
+C0947,Bodega El Roble 0947,Centro,tiendas,2022-07-21
+C0948,Tienda La Plaza 0948,Norte,tiendas,2022-09-25
+C0949,Abarrotes La Esquina 0949,Centro,tiendas,2021-07-03
+C0950,Minimercado Santa Rosa 0950,Centro,tiendas,2023-12-27
+C0951,Bodega del Centro 0951,Sur,tiendas,2022-12-12
+C0952,Tienda La Económica 0952,Sur,tiendas,2023-10-14
+C0953,Abarrotes La Paz 0953,Sur,tiendas,2023-06-10
+C0954,Minimercado Las Flores 0954,Centro,tiendas,2021-11-24
+C0955,Bodega El Trébol 0955,Sur,tiendas,2021-06-30
+C0956,Tienda San José 0956,Centro,tiendas,2023-11-25
+C0957,Abarrotes Los Pinos 0957,Sur,tiendas,2022-03-03
+C0958,Minimercado del Sur 0958,Sur,tiendas,2024-04-18
+C0959,Bodega El Sol 0959,Centro,tiendas,2024-09-15
+C0960,Tienda del Norte 0960,Centro,tiendas,2023-06-09
+C0961,Abarrotes Don Pedro 0961,Norte,tiendas,2021-12-06
+C0962,Minimercado Doña Inés 0962,Norte,tiendas,2022-12-12
+C0963,Bodega El Roble 0963,Centro,tiendas,2023-06-17
+C0964,Tienda La Plaza 0964,Sur,tiendas,2021-04-25
+C0965,Abarrotes La Esquina 0965,Norte,tiendas,2023-05-03
+C0966,Minimercado Santa Rosa 0966,Sur,tiendas,2022-03-21
+C0967,Bodega del Centro 0967,Sur,tiendas,2022-04-18
+C0968,Tienda La Económica 0968,Norte,tiendas,2023-12-04
+C0969,Abarrotes La Paz 0969,Centro,tiendas,2023-09-17
+C0970,Minimercado Las Flores 0970,Norte,tiendas,2023-04-11
+C0971,Bodega El Trébol 0971,Norte,tiendas,2022-12-28
+C0972,Tienda San José 0972,Norte,tiendas,2023-03-03
+C0973,Abarrotes Los Pinos 0973,Centro,tiendas,2021-08-24
+C0974,Minimercado del Sur 0974,Norte,tiendas,2022-08-19
+C0975,Bodega El Sol 0975,Norte,tiendas,2024-10-03
+C0976,Tienda del Norte 0976,Norte,tiendas,2023-06-12
+C0977,Abarrotes Don Pedro 0977,Centro,tiendas,2022-01-11
+C0978,Minimercado Doña Inés 0978,Norte,tiendas,2022-01-27
+C0979,Bodega El Roble 0979,Centro,tiendas,2024-09-04
+C0980,Tienda La Plaza 0980,Centro,tiendas,2024-05-04
+C0981,Abarrotes La Esquina 0981,Centro,tiendas,2021-07-08
+C0982,Minimercado Santa Rosa 0982,Norte,tiendas,2023-02-10
+C0983,Bodega del Centro 0983,Norte,tiendas,2024-08-09
+C0984,Tienda La Económica 0984,Centro,tiendas,2023-05-11
+C0985,Abarrotes La Paz 0985,Centro,tiendas,2024-08-21
+C0986,Minimercado Las Flores 0986,Sur,tiendas,2024-09-16
+C0987,Bodega El Trébol 0987,Norte,tiendas,2022-03-15
+C0988,Tienda San José 0988,Centro,tiendas,2023-06-19
+C0989,Abarrotes Los Pinos 0989,Sur,tiendas,2022-06-14
+C0990,Minimercado del Sur 0990,Norte,tiendas,2022-06-16
+C0991,Bodega El Sol 0991,Norte,tiendas,2022-12-31
+C0992,Tienda del Norte 0992,Norte,tiendas,2022-09-10
+C0993,Abarrotes Don Pedro 0993,Centro,tiendas,2021-07-12
+C0994,Minimercado Doña Inés 0994,Sur,tiendas,2022-06-16
+C0995,Bodega El Roble 0995,Centro,tiendas,2022-07-06
+C0996,Tienda La Plaza 0996,Norte,tiendas,2023-07-08
+C0997,Abarrotes La Esquina 0997,Centro,tiendas,2022-06-02
+C0998,Minimercado Santa Rosa 0998,Norte,tiendas,2023-01-03
+C0999,Bodega del Centro 0999,Sur,tiendas,2023-07-31
+C1000,Tienda La Económica 1000,Sur,tiendas,2021-03-29

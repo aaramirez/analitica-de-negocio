@@ -1,0 +1,9 @@
+producto_id,producto,categoria,precio_lista_2025,precio_lista_2026
+P01,Galletas de avena,galletas,42.0,44.1
+P02,Galletas de chocolate,galletas,48.0,50.4
+P03,Pasta larga,pastas,36.0,37.44
+P04,Pasta corta,pastas,34.0,35.36
+P05,Salsa de tomate,salsas,55.0,59.4
+P06,Mayonesa,salsas,62.0,66.96
+P07,Bebida en polvo de naranja,bebidas,58.0,61.48
+P08,Arvejas en conserva,conservas,45.0,46.35
