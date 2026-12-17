@@ -4,7 +4,7 @@ Cómo analizar datos para decidir sin ser de tecnología: formular la pregunta, 
 
 **Ver en línea:** https://aaramirez.github.io/analitica-de-negocio/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 16 capítulos con laboratorios interactivos, diagramas y prácticas, más los datos de ejemplo en `datos/` (ventas sintéticas de Alimentos Ejemplo en CSV, Excel y SQLite) para practicar en la consola de Pyodide, en Sqlime o en una hoja de cálculo.
 
 | # | Capítulo |
 |---|---|

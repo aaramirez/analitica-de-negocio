@@ -9,3 +9,34 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/analitica-de-negocio/temario.md)
+
+## Parte 1 · De la pregunta a la decisión
+
+- [01. De la pregunta a la decisión](https://aaramirez.github.io/analitica-de-negocio/01-de-la-pregunta-a-la-decision.md)
+- [02. Los cuatro tipos de analítica](https://aaramirez.github.io/analitica-de-negocio/02-cuatro-tipos-de-analitica.md)
+
+## Parte 2 · Los datos con que se analiza
+
+- [03. De dónde salen los datos](https://aaramirez.github.io/analitica-de-negocio/03-de-donde-salen-los-datos.md)
+- [04. Unir, limpiar y faltantes](https://aaramirez.github.io/analitica-de-negocio/04-unir-limpiar-faltantes.md)
+- [05. SQL y tablas dinámicas](https://aaramirez.github.io/analitica-de-negocio/05-sql-y-tablas-dinamicas.md)
+
+## Parte 3 · Estadística práctica para no engañarse
+
+- [06. Promedios y distribuciones](https://aaramirez.github.io/analitica-de-negocio/06-promedios-y-distribuciones.md)
+- [07. Correlación, causalidad y Simpson](https://aaramirez.github.io/analitica-de-negocio/07-correlacion-causalidad-simpson.md)
+- [08. Tamaño de la muestra](https://aaramirez.github.io/analitica-de-negocio/08-tamano-de-la-muestra.md)
+
+## Parte 4 · Las técnicas del análisis de negocio
+
+- [09. Segmentar, Pareto y RFM](https://aaramirez.github.io/analitica-de-negocio/09-segmentar-pareto-rfm.md)
+- [10. Cohortes, embudos y canasta](https://aaramirez.github.io/analitica-de-negocio/10-cohortes-embudos-canasta.md)
+- [11. Precio, volumen, mezcla y varianza](https://aaramirez.github.io/analitica-de-negocio/11-precio-volumen-mezcla-y-varianza.md)
+
+## Parte 5 · Experimentar, predecir y contar
+
+- [12. Pruebas A/B y diferencias](https://aaramirez.github.io/analitica-de-negocio/12-experimentos-ab.md)
+- [13. Predicción sencilla](https://aaramirez.github.io/analitica-de-negocio/13-prediccion-sencilla.md)
+- [14. Contar una historia con datos](https://aaramirez.github.io/analitica-de-negocio/14-contar-una-historia-con-datos.md)
+- [15. Herramientas e IA como analista](https://aaramirez.github.io/analitica-de-negocio/15-herramientas-e-ia-como-analista.md)
+- [16. Errores, sesgos y ética](https://aaramirez.github.io/analitica-de-negocio/16-errores-sesgos-y-etica.md)
